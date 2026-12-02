@@ -12,7 +12,7 @@ During long-duration space missions—where radio latency to Earth can reach up 
 * **Biomedical Processing Engine (`astra_bioprocessor.py`):** Python script modeling an **Autonomic Fatigue Index (AFI)** based on Heart Rate Variability (HRV) drops and Cortisol elevation, combined with bone-remodeling thresholds (Osteocalcin vs. NTx) to flag early-stage risk (`NOMINAL`, `WARNING_FATIGUE`, `CRITICAL_ALERT`).
 * **Simulated Dataset (`ASTRA_Bioprocessed_Data.csv`):** Structured biomedical telemetry calibrated against baseline ranges from the NASA Open Science Data Repository (OSDR).
 * **Squad Dashboard Prototype (`Website/`):** Front-end layout separating dynamic vital signs (heart rate, respiration, SpO2) from static or slow-trend indicators (temperature, sleep cycles, bone turnover) to minimize visual noise.
-
+## Note: Ntx was a conceptual Design.
 > **Scope Note:** Non-invasive biochemical sensing (sweat/urine spectroscopy for Cortisol and Osteocalcin/Ntx) and haptic shirt alerts are modeled conceptually as part of the target hardware architecture; the current repository implements the software interface and Python data-processing simulation.
 
 ## Repository Structure

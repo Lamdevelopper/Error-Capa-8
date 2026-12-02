@@ -1,4 +1,4 @@
-# ASTRA / Iluikali — Biomedical Telemetry & Fatigue Monitoring Prototype
+# Iluikali — Biomedical Telemetry & Fatigue Monitoring Prototype
 
 **NASA Space Apps Challenge 2026 (CDMX) — Team: Error en Capa 8**  
 **Challenge:** Monitoring Software for Astronauts on Space Missions

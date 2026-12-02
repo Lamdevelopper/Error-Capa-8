@@ -6,7 +6,7 @@
 ## Overview
 During long-duration space missions—where radio latency to Earth can reach up to 40 minutes—astronauts cannot wait for ground control to detect physiological deterioration. Current monitoring dashboards often cause cognitive overload by displaying excessive real-time graphs simultaneously.
 
-**ASTRA / Iluikali** is a 48-hour hackathon prototype designed for 4-astronaut squads. It structures physiological telemetry into three low-cognitive-load views (**Health, Sleep, and Mind**) to translate biomedical data into preventive actions before burnout or physical degradation leads to critical human error.
+**Iluikali** is a 48-hour hackathon prototype designed for 4-astronaut squads. It structures physiological telemetry into three low-cognitive-load views (**Health, Sleep, and Mind**) to translate biomedical data into preventive actions before burnout or physical degradation leads to critical human error.
 
 ## Key Components
 * **Biomedical Processing Engine (`astra_bioprocessor.py`):** Python script modeling an **Autonomic Fatigue Index (AFI)** based on Heart Rate Variability (HRV) drops and Cortisol elevation, combined with bone-remodeling thresholds (Osteocalcin vs. NTx) to flag early-stage risk (`NOMINAL`, `WARNING_FATIGUE`, `CRITICAL_ALERT`).
